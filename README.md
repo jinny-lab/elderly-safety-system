@@ -34,3 +34,7 @@ Future Development
 Future improvements may include enhanced motion detection accuracy, customizable inactivity thresholds, remote caregiver notifications, and improved system reliability.
 
 This project is an educational prototype and is not intended to replace certified emergency monitoring or medical devices.
+
+## Prototype
+
+![HOLOSUGI Prototype](./prototype.jpg)
