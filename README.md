@@ -121,7 +121,8 @@ The repository contains the source file rather than a complete MakeCode project 
 elderly-safety-system/
 ├── main.ts
 ├── prototype.jpg
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
 ## Prototype
@@ -151,3 +152,16 @@ This is an educational prototype, not a certified medical or emergency monitorin
 - Hardware reliability, timing, and false-alarm testing
 
 These are proposed improvements, not implemented features.
+
+## License
+
+Copyright (c) 2026 jinny-lab.
+
+This project is source-available under the [Custom Modified Redistribution License](./LICENSE).
+
+- Personal and commercial use, viewing, downloading, and modification are permitted.
+- Redistribution of unmodified software is prohibited without prior written permission.
+- Redistribution of substantively modified software is permitted provided the original copyright and license notices are retained, the original project is credited and linked, and the modifications are described.
+- Cosmetic changes alone, including renaming identifiers or changing formatting or comments, do not qualify as substantive modifications.
+
+Applicable legal rights, the GitHub Terms of Service, and third-party licenses remain unaffected. This educational prototype is not a certified medical or emergency monitoring device.
