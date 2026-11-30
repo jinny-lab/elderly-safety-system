@@ -1,0 +1,18 @@
+Custom Modified Redistribution License
+
+Copyright (c) 2026 jinny-lab.
+
+1. Permissions
+To the extent the copyright holder owns or controls the relevant rights, permission is granted to view, download, copy for private use, run, use commercially or noncommercially, and modify this software, subject to the conditions below. Redistribution of substantively modified versions is permitted under those conditions.
+
+2. Redistribution restrictions
+Redistribution of the original, unmodified software as a standalone copy or repackaged project is not permitted without prior written permission from the copyright holder. Merely changing names, identifiers, formatting, comments, or other cosmetic details does not qualify as substantive modification. A substantive modification must make a meaningful change to functionality, behavior, or technical implementation.
+
+3. Attribution and notices
+All copies and modified versions must retain the original copyright notice and this license notice. Redistributed modified versions must clearly credit jinny-lab and identify the original project at https://github.com/jinny-lab/elderly-safety-system, and include a description of the modifications made. Additional terms for original contributions must not remove these obligations for the original material.
+
+4. Scope and exceptions
+These conditions do not restrict rights granted by applicable law or the GitHub Terms of Service, including permitted viewing and forking within GitHub. Third-party components remain subject to their respective licenses. No rights are granted in material the copyright holder does not own or control.
+
+5. Disclaimer
+The software is provided as is, without warranties, to the extent permitted by applicable law. This educational prototype is not a certified medical or emergency monitoring device. It must not be relied upon as the sole means of protecting anyone's safety. All rights not expressly granted are reserved.
